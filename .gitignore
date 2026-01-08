@@ -1,0 +1,6 @@
+.vscode/
+venv/
+__pycache__/
+*.pbix.tmp
+.DS_Store
+Thumbs.db
